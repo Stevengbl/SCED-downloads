@@ -6,7 +6,7 @@
   ],
   "ContainedObjects_path": "ActDeck.bd4bb6",
   "CustomDeck": {
-    "2674": {
+    "43314": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12305755239735523567/B9FFCDC7312D1381D8C23A31A01D26FC3A1351F5/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12176052898169344449/E388B4071370DA4298A09C9F4C8BB2A1B64843FF/",
@@ -17,9 +17,9 @@
     }
   },
   "DeckIDs": [
-    266210,
-    270711,
-    270812
+    4331410,
+    4334311,
+    4330012
   ],
   "GUID": "bd4bb6",
   "Hands": false,

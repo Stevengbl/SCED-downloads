@@ -7,34 +7,16 @@
   ],
   "ContainedObjects_path": "Deck.485af2",
   "CustomDeck": {
-    "4010": {
-      "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16724180165373560510/EAD2EA33C1E65699220F08C81B3C01BDCDB3B90C/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14430136910093968396/19037936852998DAEA18124E3D6B708450571D08/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "4020": {
-      "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16724180165373560510/EAD2EA33C1E65699220F08C81B3C01BDCDB3B90C/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14430136910093968396/19037936852998DAEA18124E3D6B708450571D08/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "4028": {
-      "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16724180165373560510/EAD2EA33C1E65699220F08C81B3C01BDCDB3B90C/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14430136910093968396/19037936852998DAEA18124E3D6B708450571D08/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
     "4033": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16724180165373560510/EAD2EA33C1E65699220F08C81B3C01BDCDB3B90C/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14430136910093968396/19037936852998DAEA18124E3D6B708450571D08/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    },
+    "43602": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16724180165373560510/EAD2EA33C1E65699220F08C81B3C01BDCDB3B90C/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14430136910093968396/19037936852998DAEA18124E3D6B708450571D08/",
@@ -45,10 +27,10 @@
     }
   },
   "DeckIDs": [
-    402800,
-    401000,
+    4360200,
+    4360200,
     403300,
-    402000
+    4360200
   ],
   "GUID": "485af2",
   "Hands": false,

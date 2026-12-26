@@ -31,7 +31,7 @@
   ],
   "ContainedObjects_path": "EncounterDeck.4b824f",
   "CustomDeck": {
-    "2687": {
+    "43327": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11861323128725193951/C8248E5589F140C1147DC8DC60377C050F45712A/",
@@ -39,7 +39,7 @@
       "NumWidth": 3,
       "Type": 0
     },
-    "2698": {
+    "43334": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12981309439031706792/8269741D4BC11B9C2B4CCCC6C9E985EB7EF2A1AF/",
@@ -47,7 +47,7 @@
       "NumWidth": 5,
       "Type": 0
     },
-    "2709": {
+    "43345": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12994349733719565089/73CA49798A769DCF1CA679B0AD6775E6B3AA2C1F/",
@@ -55,7 +55,7 @@
       "NumWidth": 5,
       "Type": 0
     },
-    "2710": {
+    "43346": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12126064317253196593/D6240AA08B416B9DE20712B0974979EA1F4B5402/",
@@ -63,7 +63,7 @@
       "NumWidth": 6,
       "Type": 0
     },
-    "6117": {
+    "43881": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13227499109387368834/0AD4241DE35EA777B3F344FC56C8F2032A659CE7/",
@@ -73,34 +73,34 @@
     }
   },
   "DeckIDs": [
-    271000,
-    271001,
-    271002,
-    271003,
-    271004,
-    271005,
-    269807,
-    269806,
-    269809,
-    269808,
-    611710,
-    611711,
-    611712,
-    268701,
-    268700,
-    268702,
-    268703,
-    268704,
-    270900,
-    270901,
-    270902,
-    270903,
-    270904,
-    270905,
-    270906,
-    270907,
-    270908,
-    270909
+    4334600,
+    4334601,
+    4334602,
+    4334603,
+    4334604,
+    4334605,
+    4333407,
+    4333406,
+    4333409,
+    4333408,
+    4388110,
+    4388111,
+    4388112,
+    4332701,
+    4332700,
+    4332702,
+    4332703,
+    4332704,
+    4334500,
+    4334501,
+    4334502,
+    4334503,
+    4334504,
+    4334505,
+    4334506,
+    4334507,
+    4334508,
+    4334509
   ],
   "GUID": "4b824f",
   "Hands": false,

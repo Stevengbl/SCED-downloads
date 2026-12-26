@@ -36,7 +36,7 @@
   ],
   "ContainedObjects_path": "EncounterDeck.c21008",
   "CustomDeck": {
-    "2779": {
+    "43370": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11393284825476888424/D4CDD3637145402956840D81B4E3E6665172B570/",
@@ -110,13 +110,13 @@
     }
   },
   "DeckIDs": [
-    277900,
-    277901,
-    277902,
-    277903,
-    277906,
-    277905,
-    277904,
+    4337000,
+    4337001,
+    4337002,
+    4337003,
+    4337006,
+    4337005,
+    4337004,
     9231207,
     9231208,
     9231109,

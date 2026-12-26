@@ -11,7 +11,7 @@
   ],
   "ContainedObjects_path": "Agenda1bLocations.d57dc9",
   "CustomDeck": {
-    "86106": {
+    "44068": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18217523720999582886/41D5E469E732C85C3BD22C6D96B22CEBBBF4874E/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11017374725993281581/49422DA735F4DF0868B9E6DC8BCE6FD843418968/",
@@ -22,14 +22,14 @@
     }
   },
   "DeckIDs": [
-    8609800,
-    8609900,
-    8611700,
-    8610100,
-    8610200,
-    8610300,
-    8610400,
-    8611800
+    4406800,
+    4407000,
+    8613200,
+    4409900,
+    4407100,
+    4406900,
+    4409700,
+    8613300
   ],
   "GUID": "d57dc9",
   "Hands": false,

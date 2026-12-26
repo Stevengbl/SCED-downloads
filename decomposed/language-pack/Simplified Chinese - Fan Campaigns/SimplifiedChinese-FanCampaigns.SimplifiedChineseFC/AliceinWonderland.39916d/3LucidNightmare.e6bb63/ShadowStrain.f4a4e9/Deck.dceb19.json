@@ -6,7 +6,7 @@
   ],
   "ContainedObjects_path": "Deck.dceb19",
   "CustomDeck": {
-    "2682": {
+    "43322": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17607789831032757376/EB876DA620DBDB08384D9552D5C728815BD24BCF/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14142674084940729336/919EB04E779667E8F38B7E77A19731C7A23B0B5A/",
@@ -16,9 +16,9 @@
     }
   },
   "DeckIDs": [
-    268100,
-    268101,
-    268102
+    4332200,
+    4332201,
+    4332202
   ],
   "GUID": "dceb19",
   "Hands": false,

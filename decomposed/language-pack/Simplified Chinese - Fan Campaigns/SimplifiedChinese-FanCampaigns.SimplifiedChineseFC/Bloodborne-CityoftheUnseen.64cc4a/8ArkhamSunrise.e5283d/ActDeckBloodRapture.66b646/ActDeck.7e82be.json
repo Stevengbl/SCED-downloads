@@ -8,7 +8,7 @@
   ],
   "ContainedObjects_path": "ActDeck.7e82be",
   "CustomDeck": {
-    "3676": {
+    "43468": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16149302312417689684/F2117A98870FB00755F049F8CB81C9D4AE188B3D/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13582366760675045088/7593AAA288B7673CAC1D379A54EA9C1E387C92DD/",
@@ -17,7 +17,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3708": {
+    "43499": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11406278041882531527/DB7D04A5D053CC2A22BF299AF8EA6A059F74DF56/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14908589249066783926/D8864E01A0DBC410D7D971B38107ED3AD568987D/",
@@ -26,7 +26,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3709": {
+    "43500": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9950971128668523083/2348396E4DAB987EACBADF25DF8BC36A2B6A1580/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18161375207030066822/F579A1BF8B8A557E242A7A2BB92BDB1721A0718C/",
@@ -35,7 +35,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3710": {
+    "43501": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9668388532781331857/078E3D35F0BDC9F27C6E2C7E323B16349F12ECF7/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13553932467806275151/68FEE1D4F74BBC715BE05C7B924DB3B67ACDFE15/",
@@ -44,7 +44,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3711": {
+    "43502": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13106849946260449276/455D4B996C6E6412DFB528E9892CA71C8A178603/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10001045613352047614/46B2E98D6348EB8BD1E91E341915D1B3BF945089/",
@@ -55,11 +55,11 @@
     }
   },
   "DeckIDs": [
-    371000,
-    370900,
-    370800,
-    371100,
-    367600
+    4350100,
+    4350000,
+    4349900,
+    371200,
+    4346800
   ],
   "GUID": "7e82be",
   "Hands": false,

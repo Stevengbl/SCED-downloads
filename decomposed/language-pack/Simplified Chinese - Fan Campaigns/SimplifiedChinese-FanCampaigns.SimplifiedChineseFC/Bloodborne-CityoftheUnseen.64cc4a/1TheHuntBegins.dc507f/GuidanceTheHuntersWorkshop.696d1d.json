@@ -9,7 +9,7 @@
   ],
   "ContainedObjects_path": "GuidanceTheHuntersWorkshop.696d1d",
   "CustomDeck": {
-    "1001": {
+    "43011": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13675281624262967768/65E44E781068C8791BAF6EB8FAEA5F49274A8F92/",
@@ -19,12 +19,12 @@
     }
   },
   "DeckIDs": [
-    100500,
-    100400,
-    100300,
-    100200,
-    100100,
-    100000
+    4302900,
+    4302300,
+    4302100,
+    4301900,
+    4301600,
+    4301100
   ],
   "GUID": "696d1d",
   "Name": "Deck",

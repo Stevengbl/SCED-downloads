@@ -17,27 +17,10 @@
   ],
   "ContainedObjects_path": "CasinoEncounterDeck.e2f338",
   "CustomDeck": {
-    "2317": {
-      "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13317794728724786748/D7812B4CF2D7060A19B09040694FD33F1C55F6DD/",
-      "NumHeight": 7,
-      "NumWidth": 10,
-      "Type": 0
-    },
     "3093": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2482131851449827842/6566274619D7189B4BA587C2D42BFFB6652FA014/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14365994561063554907/42E404E6ACEE2AB51329FC2B8E7BDEB35E4C7CED/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "3094": {
-      "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2482131851449827842/6566274619D7189B4BA587C2D42BFFB6652FA014/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9824376539985328103/ED8C27D9585C3F821B92C5CC6D4F29CA677D48F7/",
       "NumHeight": 1,
       "NumWidth": 1,
       "Type": 0,
@@ -130,19 +113,36 @@
       "NumHeight": 1,
       "NumWidth": 1,
       "Type": 0
+    },
+    "43299": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13317794728724786748/D7812B4CF2D7060A19B09040694FD33F1C55F6DD/",
+      "NumHeight": 7,
+      "NumWidth": 10,
+      "Type": 0
+    },
+    "43384": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2482131851449827842/6566274619D7189B4BA587C2D42BFFB6652FA014/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9824376539985328103/ED8C27D9585C3F821B92C5CC6D4F29CA677D48F7/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
     }
   },
   "DeckIDs": [
     309700,
-    231727,
+    4329927,
     376000,
     364000,
-    309400,
+    4338400,
     309300,
     376100,
     361700,
     364200,
-    231727,
+    4329927,
     361800,
     364300,
     364100,

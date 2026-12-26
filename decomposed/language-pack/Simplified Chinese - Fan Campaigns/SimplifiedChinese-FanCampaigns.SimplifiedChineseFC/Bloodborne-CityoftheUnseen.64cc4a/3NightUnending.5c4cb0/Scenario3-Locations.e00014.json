@@ -18,7 +18,7 @@
   ],
   "ContainedObjects_path": "Scenario3-Locations.e00014",
   "CustomDeck": {
-    "1044": {
+    "43081": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11318409786184148690/F6B29EDFADCA54E6EA5952263458C94F2E4F1076/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14341181546203152331/C8DB595C97B63DD0AE684ACF60FFB97AF31A8850/",
@@ -29,21 +29,21 @@
     }
   },
   "DeckIDs": [
-    101800,
-    101700,
-    101400,
-    101400,
-    101400,
-    101300,
-    101000,
-    101000,
-    100900,
-    100800,
-    100700,
-    100300,
-    100200,
-    100100,
-    100000
+    4312300,
+    4312200,
+    4312100,
+    4312100,
+    4312100,
+    4312000,
+    4311900,
+    4311900,
+    4311800,
+    4311700,
+    4311600,
+    4311500,
+    4311400,
+    4311300,
+    4308100
   ],
   "GUID": "e00014",
   "Name": "Deck",

@@ -5,7 +5,7 @@
   ],
   "ContainedObjects_path": "ActDeck.bc9266",
   "CustomDeck": {
-    "86134": {
+    "44093": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15565407708517536507/6C1E9276EDBF123B95E5BCA55E8AB5221226D49C/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14805595045577236168/47B8944CB4AAF1203E64C29A6EEDEF58AAE73BB9/",
@@ -14,7 +14,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "86135": {
+    "44095": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18199530206365454187/C68FAD5EB721BF5D5A8C1904020D17E46B5F7C53/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16440189857214824207/42D01DB1A0CF9FC30961FDD75F1B36D99732A551/",
@@ -25,8 +25,8 @@
     }
   },
   "DeckIDs": [
-    8613500,
-    8613400
+    4409500,
+    4409300
   ],
   "GUID": "bc9266",
   "Hands": false,

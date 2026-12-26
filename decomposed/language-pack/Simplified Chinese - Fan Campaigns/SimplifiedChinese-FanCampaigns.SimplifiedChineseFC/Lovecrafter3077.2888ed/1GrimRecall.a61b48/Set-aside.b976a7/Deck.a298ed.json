@@ -41,7 +41,7 @@
       "NumWidth": 1,
       "Type": 0
     },
-    "3764": {
+    "43522": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11380836125363926293/4B79FE257DF866F3D5E1B32FF2D3235A72CC7CE2/",
@@ -49,7 +49,7 @@
       "NumWidth": 1,
       "Type": 0
     },
-    "3765": {
+    "43526": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14819200273085051040/4B79FE257DF866F3D5E1B32FF2D3235A72CC7CE2/",
@@ -63,8 +63,8 @@
     376100,
     376200,
     376300,
-    376400,
-    376500
+    4352200,
+    4352600
   ],
   "GUID": "a298ed",
   "Hands": false,

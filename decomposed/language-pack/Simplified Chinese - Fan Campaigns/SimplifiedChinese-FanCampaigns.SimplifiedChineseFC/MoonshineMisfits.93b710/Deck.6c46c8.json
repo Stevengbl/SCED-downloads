@@ -5,7 +5,7 @@
   ],
   "ContainedObjects_path": "Deck.6c46c8",
   "CustomDeck": {
-    "1101015": {
+    "44220": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10218282721077271768/E975BA0A62EFBB35BFB47B9CDEB3680DF2D13F75/",
@@ -15,8 +15,8 @@
     }
   },
   "DeckIDs": [
-    110101500,
-    110101501
+    4422000,
+    4422001
   ],
   "GUID": "6c46c8",
   "Hands": false,

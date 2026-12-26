@@ -7,7 +7,7 @@
   ],
   "ContainedObjects_path": "WellDeck.09e791",
   "CustomDeck": {
-    "86058": {
+    "44031": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15936528183870197313/805B9DEB611A1E193A9FD658C1942916EC6BD8BF/",
@@ -16,16 +16,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "86059": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15936528183870197313/805B9DEB611A1E193A9FD658C1942916EC6BD8BF/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86060": {
+    "44032": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16179789473265761997/B1533916D8257EF63E6D5E5BDE72175EB07961A6/",
@@ -34,7 +25,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "86061": {
+    "44033": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11044334503154182823/A632FF58A802C4C737DAECB7C2DA52B090D0EA22/",
@@ -45,10 +36,10 @@
     }
   },
   "DeckIDs": [
-    8605900,
-    8605800,
-    8606000,
-    8606100
+    4403100,
+    4403100,
+    4403200,
+    4403300
   ],
   "GUID": "09e791",
   "Hands": false,

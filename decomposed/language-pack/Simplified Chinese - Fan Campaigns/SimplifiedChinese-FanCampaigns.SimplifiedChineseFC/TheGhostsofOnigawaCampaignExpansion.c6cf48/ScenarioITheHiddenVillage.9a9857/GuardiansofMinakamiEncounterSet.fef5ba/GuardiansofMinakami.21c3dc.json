@@ -7,7 +7,7 @@
   ],
   "ContainedObjects_path": "GuardiansofMinakami.21c3dc",
   "CustomDeck": {
-    "86636": {
+    "44200": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16765696261008682098/72FA6C39A04C4A85EDF63E6BD39B886F4B434A8D/",
@@ -17,10 +17,10 @@
     }
   },
   "DeckIDs": [
-    8663100,
-    8663200,
-    8663400,
-    8663300
+    4420000,
+    4420200,
+    4420300,
+    4420400
   ],
   "GUID": "21c3dc",
   "Hands": false,

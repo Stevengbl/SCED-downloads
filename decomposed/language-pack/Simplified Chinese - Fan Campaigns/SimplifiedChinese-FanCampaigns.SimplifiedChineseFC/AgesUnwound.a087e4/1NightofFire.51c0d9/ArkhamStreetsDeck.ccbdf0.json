@@ -10,7 +10,7 @@
   ],
   "ContainedObjects_path": "ArkhamStreetsDeck.ccbdf0",
   "CustomDeck": {
-    "5390": {
+    "43654": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13946611792281528259/119FB355A4C28E2E1C3989AE95306F8C9DC6DFC5/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14135342542462637582/E18180613A81D653231DF1D5A489E47E3F259DA3/",
@@ -21,13 +21,13 @@
     }
   },
   "DeckIDs": [
-    539006,
-    539003,
-    539008,
-    539007,
-    539002,
-    539005,
-    539004
+    4365406,
+    4365403,
+    4365408,
+    4365407,
+    4365402,
+    4365405,
+    4365404
   ],
   "GUID": "ccbdf0",
   "Name": "Deck",

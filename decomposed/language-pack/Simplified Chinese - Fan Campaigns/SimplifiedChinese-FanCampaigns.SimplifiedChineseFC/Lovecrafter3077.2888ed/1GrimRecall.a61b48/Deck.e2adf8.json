@@ -15,7 +15,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3701": {
+    "43492": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15498750539303263357/671C66059B5B4EC1865FFF1C416BD1B6C77A788F/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14952144856009834529/A439D0FEAF7197AC14F3B1416EEAED1817ED23AB/",
@@ -24,7 +24,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3706": {
+    "43497": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16602027463928305812/BC466DC7798F047BD6FDD231F95437A6C75C85FF/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10237268987243090609/B5FDCE8BA932AD70D0DB34353E45F202CFDDC911/",
@@ -35,8 +35,8 @@
     }
   },
   "DeckIDs": [
-    370600,
-    370100,
+    4349700,
+    4349200,
     369000
   ],
   "GUID": "e2adf8",

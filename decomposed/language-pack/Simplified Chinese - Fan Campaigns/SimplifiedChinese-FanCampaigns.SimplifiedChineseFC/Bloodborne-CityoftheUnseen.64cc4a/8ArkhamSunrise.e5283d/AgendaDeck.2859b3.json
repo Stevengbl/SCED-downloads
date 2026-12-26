@@ -6,7 +6,7 @@
   ],
   "ContainedObjects_path": "AgendaDeck.2859b3",
   "CustomDeck": {
-    "1211": {
+    "43248": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18399308597436880789/785D5CE7A1B34C6DC2A094F75E7888080FFE8EBC/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17790053774661446931/22AC5F444A10187D6F2954DEF096C939E911C418/",
@@ -17,9 +17,9 @@
     }
   },
   "DeckIDs": [
-    364900,
-    100200,
-    364800
+    4345500,
+    4324800,
+    4345400
   ],
   "GUID": "2859b3",
   "Hands": false,

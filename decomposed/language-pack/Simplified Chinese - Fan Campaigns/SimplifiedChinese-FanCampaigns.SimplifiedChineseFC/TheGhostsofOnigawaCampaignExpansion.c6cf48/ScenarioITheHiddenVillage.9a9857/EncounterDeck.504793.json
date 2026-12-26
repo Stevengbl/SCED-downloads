@@ -23,7 +23,7 @@
   ],
   "ContainedObjects_path": "EncounterDeck.504793",
   "CustomDeck": {
-    "85976": {
+    "43990": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14728713309812207988/B09148B471B906758A2CED76C4D35DABF2F4F544/",
@@ -32,7 +32,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "85983": {
+    "43991": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14837667763044347130/63E4205A29B07D74B1F452821B4F1EABCC362911/",
@@ -41,34 +41,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "85984": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14837667763044347130/63E4205A29B07D74B1F452821B4F1EABCC362911/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85985": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14837667763044347130/63E4205A29B07D74B1F452821B4F1EABCC362911/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85986": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14837667763044347130/63E4205A29B07D74B1F452821B4F1EABCC362911/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85990": {
+    "43993": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10529446908785086531/086258FBA5A5AA125BFBBA773BF2D9BEB1212CEB/",
@@ -77,25 +50,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "85991": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10529446908785086531/086258FBA5A5AA125BFBBA773BF2D9BEB1212CEB/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85992": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10529446908785086531/086258FBA5A5AA125BFBBA773BF2D9BEB1212CEB/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85996": {
+    "43995": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18436450560518444257/9A02E33D3EBB8ED072E142B6DDED0B7875CFC4DC/",
@@ -104,25 +59,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "85997": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18436450560518444257/9A02E33D3EBB8ED072E142B6DDED0B7875CFC4DC/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "85998": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18436450560518444257/9A02E33D3EBB8ED072E142B6DDED0B7875CFC4DC/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86002": {
+    "43996": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16700243750882907773/A11691E53E2BB62661D2678EED6B68C228DB82AC/",
@@ -131,73 +68,10 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "86003": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16700243750882907773/A11691E53E2BB62661D2678EED6B68C228DB82AC/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86004": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16700243750882907773/A11691E53E2BB62661D2678EED6B68C228DB82AC/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86008": {
+    "44000": {
       "BackIsHidden": true,
       "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17640202696363041213/E8388FBAB09F026F0DDEB206DD18B489F6BC8B79/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86009": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17640202696363041213/E8388FBAB09F026F0DDEB206DD18B489F6BC8B79/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86010": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17640202696363041213/E8388FBAB09F026F0DDEB206DD18B489F6BC8B79/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86100": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14728713309812207988/B09148B471B906758A2CED76C4D35DABF2F4F544/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86105": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14728713309812207988/B09148B471B906758A2CED76C4D35DABF2F4F544/",
-      "NumHeight": 1,
-      "NumWidth": 1,
-      "Type": 0,
-      "UniqueBack": true
-    },
-    "86110": {
-      "BackIsHidden": true,
-      "BackURL": "https://raw.githubusercontent.com/ArkhamDotCards/adc-meta/main/img/cardback-encounter-tts.png",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14728713309812207988/B09148B471B906758A2CED76C4D35DABF2F4F544/",
       "NumHeight": 1,
       "NumWidth": 1,
       "Type": 0,
@@ -205,26 +79,26 @@
     }
   },
   "DeckIDs": [
-    8610000,
-    8610500,
-    8611000,
-    8597600,
-    8600800,
-    8599700,
-    8600400,
-    8600900,
-    8599200,
-    8600200,
-    8598300,
-    8599600,
-    8598400,
-    8599000,
-    8601000,
-    8599800,
-    8600300,
-    8599100,
-    8598500,
-    8598600
+    4399000,
+    4399000,
+    4399000,
+    4399000,
+    4400000,
+    4399500,
+    4399600,
+    4400000,
+    8599500,
+    4399600,
+    4399100,
+    4399500,
+    4399100,
+    8599500,
+    4400000,
+    4399500,
+    4399600,
+    8599500,
+    4399100,
+    4399100
   ],
   "GUID": "504793",
   "Hands": false,

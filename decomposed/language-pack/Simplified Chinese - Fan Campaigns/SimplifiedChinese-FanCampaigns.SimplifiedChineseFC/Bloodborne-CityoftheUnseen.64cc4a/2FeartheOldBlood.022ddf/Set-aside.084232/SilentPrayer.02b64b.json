@@ -10,7 +10,7 @@
   ],
   "ContainedObjects_path": "SilentPrayer.02b64b",
   "CustomDeck": {
-    "1038": {
+    "43074": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10850565428284013510/2741C339CB4E0D109971C55E3BB5CFBF4E50D9DF/",
@@ -20,13 +20,13 @@
     }
   },
   "DeckIDs": [
-    100500,
-    100500,
-    100300,
-    100300,
-    100000,
-    100000,
-    100000
+    4307700,
+    4307700,
+    4307500,
+    4307500,
+    4307400,
+    4307400,
+    4307400
   ],
   "GUID": "02b64b",
   "Name": "Deck",

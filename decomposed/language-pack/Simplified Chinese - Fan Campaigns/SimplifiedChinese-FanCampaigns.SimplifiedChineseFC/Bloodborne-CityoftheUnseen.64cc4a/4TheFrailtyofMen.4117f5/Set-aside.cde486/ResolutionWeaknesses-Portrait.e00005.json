@@ -7,7 +7,7 @@
   ],
   "ContainedObjects_path": "ResolutionWeaknesses-Portrait.e00005",
   "CustomDeck": {
-    "1127": {
+    "43164": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9581264466316854267/C2AFD5EDAB7DD81BCB73068D82B6E7443805AC0B/",
@@ -17,10 +17,10 @@
     }
   },
   "DeckIDs": [
-    100300,
-    100200,
-    100100,
-    100000
+    4316700,
+    4316600,
+    4316500,
+    4316400
   ],
   "GUID": "e00005",
   "Name": "Deck",

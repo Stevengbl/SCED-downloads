@@ -51,7 +51,7 @@
   ],
   "ContainedObjects_path": "EncounterDeck.374383",
   "CustomDeck": {
-    "2683": {
+    "43323": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10716638818983931420/6CCB235E4B9DFD9E8751C046B40CBE956A8B7C13/",
@@ -59,7 +59,7 @@
       "NumWidth": 6,
       "Type": 0
     },
-    "2687": {
+    "43327": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11861323128725193951/C8248E5589F140C1147DC8DC60377C050F45712A/",
@@ -67,7 +67,7 @@
       "NumWidth": 3,
       "Type": 0
     },
-    "2691": {
+    "43330": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14368641467395928717/ACA61EFDFECC2B14847B6CF2B456FEAFF8AF40F4/",
@@ -75,7 +75,7 @@
       "NumWidth": 5,
       "Type": 0
     },
-    "2704": {
+    "43340": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17326487264196970417/4808B4C6601416D171484AF5D2BC9EB7E36981D7/",
@@ -83,7 +83,7 @@
       "NumWidth": 6,
       "Type": 0
     },
-    "2709": {
+    "43345": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12994349733719565089/73CA49798A769DCF1CA679B0AD6775E6B3AA2C1F/",
@@ -91,7 +91,7 @@
       "NumWidth": 5,
       "Type": 0
     },
-    "4537": {
+    "43643": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18122593339185589483/9AB405602231CB4953B450132AE4067E576BAB03/",
@@ -99,7 +99,7 @@
       "NumWidth": 6,
       "Type": 0
     },
-    "4557": {
+    "43647": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13539731634050371659/EEAC3E880626D4E34E1207958E9976B888178B83/",
@@ -107,7 +107,7 @@
       "NumWidth": 5,
       "Type": 0
     },
-    "5496": {
+    "43667": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11789368342200659756/BA12B159A48CCACBD1E395D4DEB42F548876C4B6/",
@@ -117,54 +117,54 @@
     }
   },
   "DeckIDs": [
-    549602,
-    549601,
-    549600,
-    549605,
-    549604,
-    549603,
-    453708,
-    453706,
-    453707,
-    268309,
-    268310,
-    268311,
-    453714,
-    453713,
-    453712,
-    268315,
-    268316,
-    549619,
-    549617,
-    549620,
-    549618,
-    270422,
-    270421,
-    268701,
-    268700,
-    268702,
-    268703,
-    268704,
-    270900,
-    270901,
-    270902,
-    270903,
-    270904,
-    270905,
-    270906,
-    270907,
-    270908,
-    270909,
-    269100,
-    269101,
-    455702,
-    455703,
-    455704,
-    269105,
-    269106,
-    269107,
-    455708,
-    455709
+    4366702,
+    4366701,
+    4366700,
+    4366705,
+    4366704,
+    4366703,
+    4364308,
+    4364306,
+    4364307,
+    4332309,
+    4332310,
+    4332311,
+    4364314,
+    4364313,
+    4364312,
+    4332315,
+    4332316,
+    4366719,
+    4366717,
+    4366720,
+    4366718,
+    4334022,
+    4334021,
+    4332701,
+    4332700,
+    4332702,
+    4332703,
+    4332704,
+    4334500,
+    4334501,
+    4334502,
+    4334503,
+    4334504,
+    4334505,
+    4334506,
+    4334507,
+    4334508,
+    4334509,
+    4333000,
+    4333001,
+    4364702,
+    4364703,
+    4364704,
+    4333005,
+    4333006,
+    4333007,
+    4364708,
+    4364709
   ],
   "GUID": "374383",
   "Hands": false,

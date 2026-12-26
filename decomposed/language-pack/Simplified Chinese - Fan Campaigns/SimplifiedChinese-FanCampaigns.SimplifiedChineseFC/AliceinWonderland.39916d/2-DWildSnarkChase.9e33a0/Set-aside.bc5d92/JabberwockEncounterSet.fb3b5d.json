@@ -12,7 +12,7 @@
   ],
   "ContainedObjects_path": "JabberwockEncounterSet.fb3b5d",
   "CustomDeck": {
-    "5468": {
+    "43661": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14105537898339729574/7141772A7A45E122548A7BA882AE8DDC2A695E87/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11906857682916104364/978D419550524DB0887AEBCEA0F830D90B392E1C/",
@@ -22,15 +22,15 @@
     }
   },
   "DeckIDs": [
-    546815,
-    546816,
-    546817,
-    546818,
-    546819,
-    546820,
-    546821,
-    546822,
-    546823
+    4366115,
+    4366116,
+    4366117,
+    4366118,
+    4366119,
+    4366120,
+    4366121,
+    4366122,
+    4366123
   ],
   "GUID": "fb3b5d",
   "Hands": false,

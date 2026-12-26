@@ -6,7 +6,7 @@
   ],
   "ContainedObjects_path": "AgendaDeck.acf0fb",
   "CustomDeck": {
-    "1002": {
+    "43012": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9872330141792207549/5C30240940A25DFA72CD512F2CBF217B4C67D1DF/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11197897632965809382/9B1647C0643A4244D7D9BBB54F53284FAE0FD165/",
@@ -15,7 +15,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3224": {
+    "43396": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13419331666734173950/31A9A0E2643835FA5E3E6C660D24E54B5EBE156B/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16262385411265164594/25E49278034FA175B68AF79766CBE1C30D9DB9EC/",
@@ -24,7 +24,7 @@
       "Type": 0,
       "UniqueBack": true
     },
-    "3225": {
+    "43397": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13177987126215434407/91A42C9A1F65E46985941D99BDA246001C935185/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15637019548721820633/268F6ED73C026D9EE7BDEB489A026C20FB3F2432/",
@@ -35,9 +35,9 @@
     }
   },
   "DeckIDs": [
-    100200,
-    322400,
-    322500
+    4301200,
+    4339600,
+    4339700
   ],
   "GUID": "acf0fb",
   "Hands": false,

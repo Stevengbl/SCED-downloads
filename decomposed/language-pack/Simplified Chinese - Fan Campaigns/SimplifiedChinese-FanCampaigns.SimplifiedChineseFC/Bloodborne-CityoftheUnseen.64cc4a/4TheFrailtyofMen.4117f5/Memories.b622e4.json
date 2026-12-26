@@ -11,7 +11,7 @@
   ],
   "ContainedObjects_path": "Memories.b622e4",
   "CustomDeck": {
-    "1101": {
+    "43138": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16528963952245729203/2D8776CF6229FE6FAB9EE1F017FB20BDE02C86EB/",
@@ -21,14 +21,14 @@
     }
   },
   "DeckIDs": [
-    100700,
-    100400,
-    100100,
-    100600,
-    100500,
-    100200,
-    100300,
-    100000
+    4316100,
+    4316000,
+    4315600,
+    4315900,
+    4315800,
+    4315700,
+    4316200,
+    4313800
   ],
   "GUID": "b622e4",
   "Name": "Deck",

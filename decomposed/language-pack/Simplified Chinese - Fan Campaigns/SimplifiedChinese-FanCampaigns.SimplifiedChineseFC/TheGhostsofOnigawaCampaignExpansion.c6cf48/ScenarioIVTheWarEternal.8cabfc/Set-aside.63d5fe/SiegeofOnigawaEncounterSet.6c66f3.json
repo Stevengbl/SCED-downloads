@@ -18,7 +18,7 @@
   ],
   "ContainedObjects_path": "SiegeofOnigawaEncounterSet.6c66f3",
   "CustomDeck": {
-    "86075": {
+    "44040": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9228321647446081792/B9F5C60090E4B01729BD2A7784B29E17F7C5659C/",
@@ -28,21 +28,21 @@
     }
   },
   "DeckIDs": [
-    8607700,
-    8608400,
-    8607200,
-    8607500,
-    8607800,
-    8607100,
-    8607400,
-    8607000,
-    8608100,
-    8607900,
-    8607600,
-    8608300,
-    8608200,
-    8608000,
-    8607300
+    4404800,
+    4405400,
+    4404000,
+    4404700,
+    4404800,
+    4404000,
+    4404600,
+    4404000,
+    4405100,
+    4404900,
+    4404800,
+    4405300,
+    4405200,
+    4404900,
+    4404600
   ],
   "GUID": "6c66f3",
   "Hands": false,

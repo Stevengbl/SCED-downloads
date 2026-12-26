@@ -15,7 +15,7 @@
   ],
   "ContainedObjects_path": "FragmentsoftheNightmareDeck.e00020",
   "CustomDeck": {
-    "1183": {
+    "43220": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9575009272499458256/7F7A542423988DC364F7C6B842E3A13627E70FBA/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16622420971521691582/A5FB3D4DD4F297B4D33DC796EA5DF0B2B4DE7668/",
@@ -26,18 +26,18 @@
     }
   },
   "DeckIDs": [
-    101900,
-    101800,
-    102300,
-    102100,
-    101700,
-    102200,
-    101500,
-    101400,
-    102000,
-    101300,
-    101200,
-    101600
+    4323400,
+    4323300,
+    4323200,
+    4323100,
+    4323000,
+    4322900,
+    4322800,
+    4322700,
+    4322600,
+    4322500,
+    4322000,
+    4322400
   ],
   "GUID": "e00020",
   "Name": "Deck",

@@ -13,7 +13,7 @@
   ],
   "ContainedObjects_path": "RallyDeck.a0fc35",
   "CustomDeck": {
-    "86014": {
+    "44002": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13987089340663567063/25CD3788A8977B3A7718B356980246B2853D779F/",
@@ -23,16 +23,16 @@
     }
   },
   "DeckIDs": [
-    8601900,
-    8602200,
-    8602000,
-    8602100,
-    8601700,
-    8601600,
-    8601300,
-    8601800,
-    8601500,
-    8601400
+    4400700,
+    4401000,
+    4400800,
+    4400900,
+    4400500,
+    4400600,
+    4400200,
+    8603900,
+    4400400,
+    4400300
   ],
   "GUID": "a0fc35",
   "Hands": false,
